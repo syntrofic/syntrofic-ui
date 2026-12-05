@@ -541,7 +541,10 @@ watch([mainNode, isMainScrollRegion], ([main, scrolls], _previous, onCleanup) =>
   });
 }, {flush: 'post'});
 
-// auto 模式下测量 header 高度，供 sticky sideNav 使用
+// auto 模式下测量 header 高度，供 sticky sideNav 使用。
+// Layout 以 layoutWidth 为 key 会 remount，必须在 headerEl 换新后重新 observe；
+// 否则 ResizeObserver 仍盯着已卸载节点，getBoundingClientRect() 为 0，侧栏变成
+// 100dvh 叠在顶栏下（短页 document 高度 +48，如 /changelog/cli/14）。
 let headerObserver: ResizeObserver | null = null;
 function observeHeaderHeight() {
   if (headerObserver != null) {
@@ -551,10 +554,18 @@ function observeHeaderHeight() {
   const header = headerEl.value;
   const shell = shellEl.value;
   if (header == null || shell == null || !isAuto.value || typeof ResizeObserver === 'undefined') {
+    if (shell != null && (!isAuto.value || header == null)) {
+      shell.style.removeProperty('--_app-shell-header-height');
+    }
     return;
   }
   const update = () => {
-    shell.style.setProperty('--_app-shell-header-height', `${header.getBoundingClientRect().height}px`);
+    const current = headerEl.value;
+    if (current == null || !current.isConnected || shellEl.value == null) return;
+    shellEl.value.style.setProperty(
+      '--_app-shell-header-height',
+      `${current.getBoundingClientRect().height}px`,
+    );
   };
   headerObserver = new ResizeObserver(update);
   headerObserver.observe(header);
@@ -570,6 +581,11 @@ onMounted(() => {
   void nextTick(() => {
     if (isMounted) reconcileLayoutWidth();
   });
+});
+// Re-bind after Layout remounts (layoutWidth key) or when the banner/header appears.
+watch([headerEl, shellEl, isAuto, layoutWidth], () => {
+  if (!isMounted) return;
+  void nextTick(() => observeHeaderHeight());
 });
 onBeforeUnmount(() => {
   isMounted = false;

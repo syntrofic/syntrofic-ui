@@ -1,0 +1,1 @@
+Optimized hero JPEGs are Meta Astryx landing assets re-encoded at the same sizes the official Next image optimizer serves (w=384 / w=128, q=75), for pixel-parity with astryx.atmeta.com. Source webps remain alongside.

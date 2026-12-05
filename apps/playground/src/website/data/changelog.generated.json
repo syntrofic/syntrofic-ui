@@ -4,9 +4,20 @@
     "name": "@astryxdesign/core",
     "href": "/changelog",
     "pageCount": 14,
-    "releaseCount": 67,
-    "source": "https://github.com/meta/astryx/blob/f3859a4a262b7c0646843411872e70acc3d7eb0e/packages/core/CHANGELOG.md",
+    "releaseCount": 68,
+    "source": "https://github.com/meta/astryx/blob/cb7f3988b6e1b49e2b9aa4baad81bf7626568099/packages/core/CHANGELOG.md",
     "releases": [
+      {
+        "version": "0.7.19",
+        "page": 1,
+        "categories": [
+          "Fixes",
+          "Performance",
+          "Documentation",
+          "Other Changes",
+          "Contributors"
+        ]
+      },
       {
         "version": "0.7.18",
         "page": 1,
@@ -58,7 +69,7 @@
       },
       {
         "version": "0.7.14",
-        "page": 1,
+        "page": 2,
         "categories": [
           "New Features",
           "Fixes",
@@ -117,7 +128,7 @@
       },
       {
         "version": "0.7.9",
-        "page": 2,
+        "page": 3,
         "categories": [
           "New Features",
           "Fixes",
@@ -179,7 +190,7 @@
       },
       {
         "version": "0.7.4",
-        "page": 3,
+        "page": 4,
         "categories": [
           "New Features",
           "Fixes",
@@ -237,7 +248,7 @@
       },
       {
         "version": "0.6.8",
-        "page": 4,
+        "page": 5,
         "categories": [
           "New Features",
           "Fixes",
@@ -286,7 +297,7 @@
       },
       {
         "version": "0.6.3",
-        "page": 5,
+        "page": 6,
         "categories": [
           "New Features",
           "Fixes",
@@ -332,7 +343,7 @@
       },
       {
         "version": "0.5.3",
-        "page": 6,
+        "page": 7,
         "categories": [
           "New Components",
           "New Features",
@@ -385,7 +396,7 @@
       },
       {
         "version": "0.4.6",
-        "page": 7,
+        "page": 8,
         "categories": [
           "New Features",
           "Fixes",
@@ -433,7 +444,7 @@
       },
       {
         "version": "0.4.1",
-        "page": 8,
+        "page": 9,
         "categories": [
           "New Features",
           "Fixes",
@@ -488,7 +499,7 @@
       },
       {
         "version": "0.1.8",
-        "page": 9,
+        "page": 10,
         "categories": [
           "Breaking Changes",
           "New Features",
@@ -542,7 +553,7 @@
       },
       {
         "version": "0.1.3",
-        "page": 10,
+        "page": 11,
         "categories": [
           "Breaking Changes",
           "New Features",
@@ -599,7 +610,7 @@
       },
       {
         "version": "0.0.14",
-        "page": 11,
+        "page": 12,
         "categories": [
           "Breaking Changes",
           "Upgrade",
@@ -649,7 +660,7 @@
       },
       {
         "version": "0.0.8",
-        "page": 12,
+        "page": 13,
         "categories": [
           "Breaking Changes",
           "Fixes",
@@ -691,7 +702,7 @@
       },
       {
         "version": "0.0.3",
-        "page": 13,
+        "page": 14,
         "categories": [
           "Patch Changes"
         ]
@@ -716,9 +727,17 @@
     "name": "@astryxdesign/cli",
     "href": "/changelog/cli",
     "pageCount": 14,
-    "releaseCount": 66,
-    "source": "https://github.com/meta/astryx/blob/f3859a4a262b7c0646843411872e70acc3d7eb0e/packages/cli/CHANGELOG.md",
+    "releaseCount": 67,
+    "source": "https://github.com/meta/astryx/blob/cb7f3988b6e1b49e2b9aa4baad81bf7626568099/packages/cli/CHANGELOG.md",
     "releases": [
+      {
+        "version": "0.7.19",
+        "page": 1,
+        "categories": [
+          "Fixes",
+          "Contributors"
+        ]
+      },
       {
         "version": "0.7.18",
         "page": 1,
@@ -772,7 +791,7 @@
       },
       {
         "version": "0.7.14",
-        "page": 1,
+        "page": 2,
         "categories": [
           "Experimental APIs",
           "New Features",
@@ -830,7 +849,7 @@
       },
       {
         "version": "0.7.9",
-        "page": 2,
+        "page": 3,
         "categories": [
           "Experimental APIs",
           "New Features",
@@ -889,7 +908,7 @@
       },
       {
         "version": "0.7.4",
-        "page": 3,
+        "page": 4,
         "categories": [
           "Experimental APIs",
           "New Features",
@@ -945,7 +964,7 @@
       },
       {
         "version": "0.6.8",
-        "page": 4,
+        "page": 5,
         "categories": [
           "Fixes",
           "Documentation",
@@ -996,7 +1015,7 @@
       },
       {
         "version": "0.6.3",
-        "page": 5,
+        "page": 6,
         "categories": [
           "New Features",
           "Contributors"
@@ -1041,7 +1060,7 @@
       },
       {
         "version": "0.5.3",
-        "page": 6,
+        "page": 7,
         "categories": [
           "New Components",
           "New Features",
@@ -1088,7 +1107,7 @@
       },
       {
         "version": "0.4.6",
-        "page": 7,
+        "page": 8,
         "categories": [
           "New Features",
           "Fixes",
@@ -1130,7 +1149,7 @@
       },
       {
         "version": "0.4.1",
-        "page": 8,
+        "page": 9,
         "categories": [
           "Fixes",
           "Contributors"
@@ -1182,7 +1201,7 @@
       },
       {
         "version": "0.1.8",
-        "page": 9,
+        "page": 10,
         "categories": [
           "Breaking Changes",
           "New Features",
@@ -1229,7 +1248,7 @@
       },
       {
         "version": "0.1.3",
-        "page": 10,
+        "page": 11,
         "categories": [
           "New Features",
           "Fixes",
@@ -1285,7 +1304,7 @@
       },
       {
         "version": "0.0.14",
-        "page": 11,
+        "page": 12,
         "categories": [
           "Codemods",
           "New Features",
@@ -1329,7 +1348,7 @@
       },
       {
         "version": "0.0.7",
-        "page": 12,
+        "page": 13,
         "categories": [
           "Codemods",
           "Upgrade"
@@ -1367,7 +1386,7 @@
       },
       {
         "version": "0.0.2",
-        "page": 13,
+        "page": 14,
         "categories": [
           "New Features",
           "Codemods",
@@ -1386,9 +1405,17 @@
     "name": "@astryxdesign/richtext",
     "href": "/changelog/richtext",
     "pageCount": 4,
-    "releaseCount": 19,
-    "source": "https://github.com/meta/astryx/blob/f3859a4a262b7c0646843411872e70acc3d7eb0e/packages/richtext/CHANGELOG.md",
+    "releaseCount": 20,
+    "source": "https://github.com/meta/astryx/blob/cb7f3988b6e1b49e2b9aa4baad81bf7626568099/packages/richtext/CHANGELOG.md",
     "releases": [
+      {
+        "version": "0.7.19",
+        "page": 1,
+        "categories": [
+          "Documentation",
+          "Contributors"
+        ]
+      },
       {
         "version": "0.7.18",
         "page": 1,
@@ -1430,7 +1457,7 @@
       },
       {
         "version": "0.7.14",
-        "page": 1,
+        "page": 2,
         "categories": []
       },
       {
@@ -1463,7 +1490,7 @@
       },
       {
         "version": "0.7.9",
-        "page": 2,
+        "page": 3,
         "categories": [
           "Fixes",
           "Contributors"
@@ -1507,7 +1534,7 @@
       },
       {
         "version": "0.7.4",
-        "page": 3,
+        "page": 4,
         "categories": []
       },
       {

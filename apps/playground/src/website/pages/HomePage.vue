@@ -315,7 +315,7 @@ watchEffect(() => {
               <span>Points</span>
               <span>{{ slide.points }}/{{ slide.total }}</span>
             </div>
-            <div class="s-hero-points__bar" aria-hidden="true"><VisuallyHidden>Points</VisuallyHidden><span class="s-hero-points__fill" :style="{width: slide.points / slide.total * 100 + '%'}" /></div>
+            <ProgressBar class="s-hero-points__bar" label="Points" is-label-hidden :has-value-label="false" :value="slide.points" :max="slide.total" />
             <div class="s-hero-points__person">
               <img src="/website/hero/avatar-ami-pena.webp" alt="" loading="lazy" />
               <span>Ami Pena</span>

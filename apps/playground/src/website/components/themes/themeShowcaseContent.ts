@@ -141,12 +141,14 @@ const MATCHA_CONTENT: ThemeShowcaseContent = {
 // Butter bakery — butter/breakfast photos. Only five Butter assets exist, so
 // the croissant is reused for the sixth slot.
 const BUTTER_IMAGES: Record<string, string> = {
-  watch: photo('/images/butter/preview-watch.png'),
-  headphones: photo('/images/butter/preview-headphones.png'),
-  backpack: photo('/images/butter/preview-backpack.png'),
-  wallet: photo('/images/butter/preview-wallet.png'),
-  tumbler: photo('/images/butter/preview-tumbler.png'),
-  throw_: photo('/images/butter/preview-throw.png'),
+  // Official community / landing store uses /landing/themes/*.webp (320²),
+  // not the 704² preview PNG set — those drove the community theme-card photo AA.
+  watch: photo('/landing/themes/butter-watch.webp'),
+  headphones: photo('/landing/themes/butter-headphones.webp'),
+  backpack: photo('/landing/themes/butter-backpack.webp'),
+  wallet: photo('/landing/themes/butter-wallet.webp'),
+  tumbler: photo('/landing/themes/butter-tumbler.webp'),
+  throw_: photo('/landing/themes/butter-throw.webp'),
 };
 
 const BUTTER_CONTENT: ThemeShowcaseContent = {

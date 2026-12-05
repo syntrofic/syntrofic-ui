@@ -11,6 +11,21 @@
 
 :root {
   --site-port-banner-height: 0px;
+  /* Official docs shell pins the top chrome at 48px and sizes the sidenav to the
+     remaining viewport. AppShell also measures --_app-shell-header-height in JS;
+     this fallback matches official when the measured var is unset. */
+  --appshell-header-height: 48px;
+}
+
+/* Mirror official:
+   .astryx-docs-shell :has(> .astryx-app-shell-sidenav) {
+     top: var(--appshell-header-height);
+     height: calc(100dvh - var(--appshell-header-height));
+   }
+   Prefer the live measured header (includes the community port banner) when set. */
+.site-shell .astryx-app-shell__side-nav-sticky {
+  top: var(--_app-shell-header-height, var(--appshell-header-height, 48px));
+  height: calc(100dvh - var(--_app-shell-header-height, var(--appshell-header-height, 48px)));
 }
 
 .site-port-banner {
@@ -609,7 +624,7 @@ body[data-hero-dark] .s-hero__dots .astryx-pagination-dot:focus-visible {
   padding: 16px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .s-hero-points__head {
@@ -618,6 +633,8 @@ body[data-hero-dark] .s-hero__dots .astryx-pagination-dot:focus-visible {
   justify-content: space-between;
   font-size: 14px;
   font-weight: 600;
+  line-height: 20px;
+  min-height: 20px;
 }
 
 .s-hero-points__head span {
@@ -627,30 +644,24 @@ body[data-hero-dark] .s-hero__dots .astryx-pagination-dot:focus-visible {
 }
 
 .s-hero-points__bar {
-  height: 6px;
-  border-radius: var(--radius-full);
-  background: var(--color-background-muted);
-  overflow: hidden;
-}
-
-.s-hero-points__fill {
-  display: block;
-  width: 78%;
-  height: 100%;
-  background: var(--color-accent);
+  /* ProgressBar owns track geometry (official ~6.8px after 0.85 scale). */
+  width: 100%;
 }
 
 .s-hero-points__person {
   display: flex;
   align-items: center;
   gap: 8px;
+  /* Official stacks gap=8 plus an extra spacing-2 margin on the person row. */
+  margin-block-start: 8px;
   font-size: 12px;
   color: var(--color-text-secondary);
 }
 
 .s-hero-points__person img {
-  width: 20px;
-  height: 20px;
+  /* Unscaled 24px → 20.4px after the floating-cards 0.85 scale (matches official). */
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   object-fit: cover;
 }
@@ -680,8 +691,9 @@ body[data-hero-dark] .s-hero__dots .astryx-pagination-dot:focus-visible {
 }
 
 .s-hero-mini-card__top img {
-  width: 41px;
-  height: 41px;
+  /* Unscaled 48px → 40.8px after the 0.85 scale (matches official mini thumb). */
+  width: 48px;
+  height: 48px;
   border-radius: var(--radius-inner);
   object-fit: cover;
 }

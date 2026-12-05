@@ -22,9 +22,9 @@ export const HOME_THEME_INTERVAL = 4500;
 export const HOME_THEMES: readonly HeroTheme[] = [
   {
     label: 'Astryx', theme: astryxTheme, accent: ['yellow', 'yellow', 'pink'],
-    main: {name: 'Minimalist watch', description: 'Clean design, everyday durability.', image: '/website/hero/neutral-watch.webp'},
-    feature: {name: 'Wireless headphones', image: '/website/hero/neutral-headphones.webp'},
-    mini: {name: 'Canvas backpack', description: 'Water-resistant.', image: '/website/hero/neutral-backpack.webp'},
+    main: {name: 'Minimalist watch', description: 'Clean design, everyday durability.', image: '/website/hero/optimized/neutral-watch.jpg'},
+    feature: {name: 'Wireless headphones', image: '/website/hero/optimized/neutral-headphones.jpg'},
+    mini: {name: 'Canvas backpack', description: 'Water-resistant.', image: '/website/hero/optimized/neutral-backpack.jpg'},
     member: 'Ami Pena', points: 7, total: 8,
   },
   {
